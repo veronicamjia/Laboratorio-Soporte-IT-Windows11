@@ -1,0 +1,15 @@
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.vbox
+*.vbox-prev
+*.ova
+*.ovf
+*.iso
+*.sav
+*.log
+Inventario_IT003.txt
+.env
+Thumbs.db
+.DS_Store
